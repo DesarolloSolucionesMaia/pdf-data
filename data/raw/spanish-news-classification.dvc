@@ -1,0 +1,6 @@
+outs:
+- md5: 61547fa429bed9fbfe6a1544d9c9fd27.dir
+  size: 4996424
+  nfiles: 3
+  hash: md5
+  path: spanish-news-classification
